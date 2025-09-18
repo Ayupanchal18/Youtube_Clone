@@ -1,5 +1,25 @@
-Run Npm run in both end.
-Google authentication has been used for login.
-Node modules has been deleted.
+The node_modules folder has been deleted.
 
-Demo Link - https://drive.google.com/file/d/1o9VNZ0XIKpS2SD1p07jmfvuIXsMJf7B_/view?usp=sharing
+If an error occurs while installing node modules, please forcefully install them.
+If any required module is missing, please install it manually.
+
+For the client part, use the command:
+
+npm run start
+
+For the server part, use the command:
+
+nodemon 
+
+(You can find the script in the package.json file and run it from there.)
+
+Connect the MongoDB database using Compass. The connection link is available in the .env file.
+
+The app requires signing in or signing up through Google authentication; otherwise, the comments function will not work.
+
+
+Repo link - https://github.com/Ayupanchal18/Youtube2.0
+
+Couldn't deploy to some unsolved errors.
+
+Demo Video Link - https://drive.google.com/file/d/1o9VNZ0XIKpS2SD1p07jmfvuIXsMJf7B_/view?usp=sharing
